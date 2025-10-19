@@ -39,4 +39,5 @@ public interface GameRepository extends JpaRepository<Game, Long> {
     // You can also define custom query methods just by naming convention:
     // Example: List<Game> findByGenre(String genre);
     // Spring will generate the SQL automatically (SELECT * FROM games WHERE genre = ?)
+    Game findByTitle(String title);
 }
